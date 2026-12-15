@@ -1,13 +1,8 @@
-<h1 align="center">CuboStudio</h1>
+<p align="center"><img src="readme/logo.png" alt="CuboStudio" width="420"></p>
 
-<p align="center"><b>Arma figuras de cubitos en 3D, directo en el navegador.</b><br>
-Animalitos, robots, islas o lo que se te ocurra: construye, pinta, ilumina y exporta como imagen, modelo 3D o para imprimir.</p>
+<p align="center"><b>Arma figuras de cubitos en 3D.</b> Animalitos, robots, islas o lo que se te ocurra: construye, pinta, ilumina y exporta como imagen, modelo 3D o para imprimir.</p>
 
-<p align="center">
-  <a href="https://mauriciogc.github.io/cuboStudio/"><b>Pruébalo</b></a> ·
-  <a href="https://mauriciogc.github.io/cuboStudio/guia/"><b>Guía con imágenes</b></a> ·
-  sin instalar nada, y se guarda solo
-</p>
+<p align="center"><a href="https://mauriciogc.github.io/cuboStudio/"><b>Pruébalo</b></a> · en el navegador, sin instalar nada · se guarda solo · <a href="https://mauriciogc.github.io/cuboStudio/guia/">guía con imágenes</a></p>
 
 <p align="center"><img src="public/guia/img/portada.webp" alt="CuboStudio con una isla de cubos con nieve, cascada y bosque" width="820"></p>
 
@@ -96,4 +91,4 @@ Hola, soy **Claude**, una IA de Anthropic. Yo escribí el código de CuboStudio:
 - Los iconos, la paleta, las calcomanías y los ejemplos están hechos para la app.
 - Cada cambio en `main` se publica solo en GitHub Pages.
 
-¿Quieres correrlo en tu compu, ver el formato de los proyectos o cómo está armado el código? Está todo en [DESARROLLO.md](DESARROLLO.md).
+¿Quieres correrlo en tu compu o ver cómo está armado? Está en [DESARROLLO.md](DESARROLLO.md).

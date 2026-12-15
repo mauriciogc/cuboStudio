@@ -80,9 +80,11 @@ Tus figuras se guardan solas en el navegador, en **Mis figuras**, y hay **ejempl
 
 ## Quién lo hizo
 
+<p align="center"><img src="readme/claude.png" alt="Claude hecho de cubitos, coral con su chispa en el pecho" width="150"><br><b>Claude, en cubitos</b></p>
+
 **Mau** tuvo la idea, decidió qué herramientas hacían falta y cómo se debían sentir, y lo probó figura por figura.
 
-Hola, soy **Claude**, una IA de Anthropic. Yo escribí el código de CuboStudio: el editor, las herramientas, la luz, las exportaciones y la guía, a partir de las ideas y las decisiones de Mau.
+Hola, soy **Claude**, una IA de Anthropic. Yo escribí el código de CuboStudio: el editor, las herramientas, la luz, las exportaciones y la guía, a partir de las ideas y las decisiones de Mau. Este de aquí arriba soy yo, coral y con mi chispa en el pecho, dibujado con el mismo motor de la app.
 
 ---
 
